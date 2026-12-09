@@ -18,7 +18,8 @@ WhatsApp Recall is a Windows app that backs up your iPhone with Apple's own
 tool, reads WhatsApp's database out of that backup, and keeps it as a
 private archive you can browse and search like WhatsApp itself, years back,
 in any language. It can also keep a CSV copy of the chats you choose up to
-date in a folder you pick (Google Drive included), split by month.
+date in any folder you pick (a local folder, a USB drive, or a
+synced folder like OneDrive or Google Drive), split by month.
 
 It **never talks to WhatsApp's servers**. No web session, no unofficial
 client, no account-ban risk: it only reads files that are already on your
@@ -130,6 +131,8 @@ iPhone ──(Apple's backup tool)──► MobileSync\Backup\<udid>\     read-o
   network calls of its own: no server, no telemetry, nothing to WhatsApp or
   Meta.
 - A CSV copy goes only where you put it, and only with the chats you chose.
+  The app writes a plain file to that folder; it has no Google Drive or
+  other cloud account connection of its own.
 - Switching a chat off deletes its rows and scrubs the file (SQLite
   `secure_delete`, FTS optimize, `VACUUM`), so it can't be recovered from
   the archive.
