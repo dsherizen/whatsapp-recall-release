@@ -5,8 +5,8 @@
 **Your whole WhatsApp history, searchable on your own PC. Backed up from your
 iPhone, kept private, never connected to WhatsApp.**
 
-[![CI](https://github.com/dsherizen/whatsapp-recall/actions/workflows/ci.yml/badge.svg)](https://github.com/dsherizen/whatsapp-recall/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/dsherizen/whatsapp-recall)](https://github.com/dsherizen/whatsapp-recall/releases/latest)
+[![CI](https://github.com/dsherizen/whatsapp-recall-release/actions/workflows/ci.yml/badge.svg)](https://github.com/dsherizen/whatsapp-recall-release/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/dsherizen/whatsapp-recall-release)](https://github.com/dsherizen/whatsapp-recall-release/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Windows](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue)
 
@@ -59,7 +59,7 @@ PC.
 ## Install
 
 1. Download `WhatsAppRecall-Setup.exe` from the
-   [latest release](https://github.com/dsherizen/whatsapp-recall/releases/latest).
+   [latest release](https://github.com/dsherizen/whatsapp-recall-release/releases/latest).
 2. Run it. No admin rights needed. It installs Apple's **Apple Devices**
    app if it's missing.
 3. In Apple Devices, tick **Encrypt local backup** once (recommended), then
@@ -82,8 +82,8 @@ Business on it. Android isn't supported.
 
 ```powershell
 # needs uv: https://docs.astral.sh/uv/
-git clone https://github.com/dsherizen/whatsapp-recall
-cd whatsapp-recall
+git clone https://github.com/dsherizen/whatsapp-recall-release
+cd whatsapp-recall-release
 uv sync
 uv run whatsapp-recall app          # the window
 uv run whatsapp-recall --help       # the CLI
