@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "whatsapp-recall"
+version = "0.7.0"
+description = "Turn local iPhone backups into a private, searchable WhatsApp archive you can ask Claude about"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.1",
+    "iphone_backup_decrypt>=0.9.0",
+    "pyside6>=6.6",
+    "tzdata>=2024.1",
+]
+
+[project.scripts]
+whatsapp-recall = "whatsapp_recall.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/whatsapp_recall"]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.21.0",
+    "pytest>=9.0.3",
+]

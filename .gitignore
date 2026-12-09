@@ -1,0 +1,24 @@
+# Chat data -- never commit, never cloud-sync
+store/
+exports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Build artifacts (PyInstaller onedir + Inno Setup output, at any depth)
+output/
+*.exe
+
+# Env / secrets
+.env
+
+# Claude Code local settings
+.claude/settings.local.json

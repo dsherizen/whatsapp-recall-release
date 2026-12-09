@@ -1,0 +1,6 @@
+{
+  "name": "whatsapp-recall",
+  "description": "Ask questions about your own local WhatsApp archive — who to call back, search messages, read chats — answered by querying the archive on demand, never loading it all into context.",
+  "version": "0.3.0",
+  "keywords": ["whatsapp", "messages", "archive", "recall", "search", "cowork"]
+}
