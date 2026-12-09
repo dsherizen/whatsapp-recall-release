@@ -789,7 +789,8 @@ def _split_index(user: str, tz_label: str, files: list[dict],
            "parts). Inside a file the rows go chat by chat, each chat's "
            "messages in time order. Columns: "
            f"datetime ({tz_label}), chat, sender (\"Me\" is {user}), "
-           "message. \"[media]\" marks a photo, video or file. To find "
+           "message, in reply to (the message a reply answers). "
+           "\"[media]\" marks a photo, video or file. To find "
            "something, look up the chat or the dates below and open that "
            "file.", "",
            "| File | From | To | Messages | Chats (busiest first) |",
